@@ -37,3 +37,29 @@ result.real=x.real+y.real;
 result.imag=x.imag+y.imag;
 return result;
 }
+
+---------------------------------------------------------
+---------------------------------------------------------
+
+Part 2:
+
+Overloading operator insertion
+for Fraction:
+friend ostream& operator << (ostream &o, Fraction &f)
+
+ostream& operator << (ostream &o, Fraction &f)
+{
+o << f.getNum() << "/" << f.getDen();
+return o;
+}
+
+int main()
+{
+Fraction alpha;
+alpha.setNum(5);
+alpha.setDen(7);
+cout << alpha;
+}
+
+CONSOLE:
+5/7
