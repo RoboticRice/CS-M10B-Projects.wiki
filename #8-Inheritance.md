@@ -31,7 +31,7 @@ Class Polygon3D : public Polygon2D
 private:
 int depth;
 public:
-Polygon3D(int w, int h, int d)
+Polygon3D(int w, int h, int d):Polygon2D(w,h) //this calls the polygon2d constructor as well as the 3d constructor
 {
 width = w;
 height = h;
